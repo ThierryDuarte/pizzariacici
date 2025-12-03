@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria da Cici - As Melhores Pizzas da Região</title>
+    <meta name="description" content="Pizzaria da Cici - Pizzas artesanais, comidas caseiras e muito mais. Venha nos visitar!">
+    
+    <!-- Preconnect para recursos externos -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- CSS inline crítico para renderização inicial -->
+    <style>
+        html{scroll-behavior:smooth}
+        body{margin:0;font-family:'Segoe UI',sans-serif;overflow-x:hidden}
+        .header{position:fixed;top:0;width:100%;background:#fff;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+    </style>
+    
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="estilo.css">
+    
+    <!-- Font Awesome com defer -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+</head>
+<body>
+    <!-- Header com navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="#home" class="logo">
+                        <span>Pizzaria da Cici</span>
+                    </a>
+                    
+                    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link">Início</a></li>
+                        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                        <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Bem-vindo à Pizzaria da Cici</h1>
+                <p class="hero-subtitle">Sabores autênticos que conquistam corações há anos</p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+                    <a href="#contato" class="btn btn-secondary">Fazer Pedido</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por Que Escolher a Pizzaria da Cici?</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="sobre-grid">
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <h3>Pizzas Artesanais</h3>
+                    <p>Massas preparadas diariamente com ingredientes selecionados e receitas tradicionais que passam de geração em geração.</p>
+                </div>
+                
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Forno à Lenha</h3>
+                    <p>Nossas pizzas são assadas em forno à lenha, garantindo aquele sabor defumado inigualável e crocância perfeita.</p>
+                </div>
+                
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Comida Caseira</h3>
+                    <p>Além de pizzas, servimos pratos caseiros deliciosos como feijão tropeiro, carnes especiais e mandioca crocante.</p>
+                </div>
+                
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Ingredientes Frescos</h3>
+                    <p>Selecionamos os melhores ingredientes frescos todos os dias para garantir qualidade e sabor em cada mordida.</p>
+                </div>
+                
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Atendimento Rápido</h3>
+                    <p>Valorizamos seu tempo! Pedidos preparados com agilidade sem comprometer a qualidade que você merece.</p>
+                </div>
+                
+                <div class="sobre-card">
+                    <div class="sobre-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Feito com Amor</h3>
+                    <p>Cada prato é preparado com carinho e dedicação pela Cici e sua equipe, tratando você como parte da família.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Cardápio -->
+    <section id="cardapio" class="cardapio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nosso Cardápio</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Confira nossas deliciosas opções</p>
+            </div>
+
+            <!-- Pizzas -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-pizza-slice"></i> Pizzas Tradicionais</h3>
+                <div class="cardapio-grid">
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza1.jpg" alt="Pizza Margherita" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Margherita</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, tomate fresco, manjericão, azeite de oliva, orégano</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza2.jpg" alt="Pizza Calabresa" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Calabresa</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, calabresa fatiada, cebola, azeitonas, orégano</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza3.jpg" alt="Pizza Portuguesa" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Portuguesa</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, presunto, ovos, cebola, pimentão, tomate, azeitonas, orégano</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza4.jpg" alt="Pizza Frango Catupiry" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Frango Catupiry</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, frango desfiado, catupiry, milho, azeitonas</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza5.png" alt="Pizza 4 Queijos" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>4 Queijos</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, provolone, parmesão, catupiry, orégano</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="pizza6.png" alt="Pizza Bacon" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Bacon</h4>
+                        </div>
+                        <p class="item-descricao">Mussarela, bacon crocante, azeitonas, orégano</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizzas Especiais -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-star"></i> Pizzas Especiais</h3>
+                <div class="cardapio-grid">
+                    <div class="cardapio-item destaque">
+                        <div class="item-badge">Especial</div>
+                        <div class="item-imagem">
+                            <img src="pizza1.jpg" alt="Pizza Cici Especial" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Cici Especial</h4>
+                        </div>
+                        <p class="item-descricao">Calabresa, bacon, milho, catupiry, cheddar e mussarela</p>
+                    </div>
+                    
+                    <div class="cardapio-item destaque">
+                        <div class="item-badge">Especial</div>
+                        <div class="item-imagem">
+                            <img src="pizza2.jpg" alt="Pizza Picanha" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Picanha</h4>
+                        </div>
+                        <p class="item-descricao">Picanha em cubos, rúcula, tomate seco e mussarela</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comidas -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-drumstick-bite"></i> Comidas Caseiras</h3>
+                <div class="cardapio-grid">
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="feijao tropeira.png" alt="Feijão Tropeiro" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Feijão Tropeiro</h4>
+                        </div>
+                        <p class="item-descricao">Feijão, bacon, linguiça, ovos, farinha de mandioca e temperos especiais</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="carnebrasa.jpg" alt="Carne na Brasa" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Carne na Brasa</h4>
+                        </div>
+                        <p class="item-descricao">Carne bovina grelhada, acompanha arroz, feijão e mandioca</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="carnemandioca.png" alt="Mandioca Frita" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Mandioca Frita</h4>
+                        </div>
+                        <p class="item-descricao">Mandioca crocante por fora e macia por dentro</p>
+                    </div>
+                    
+                    <div class="cardapio-item">
+                        <div class="item-imagem">
+                            <img src="costelaassada.jpg" alt="Costela Assada" loading="lazy" decoding="async">
+                        </div>
+                        <div class="item-header">
+                            <h4>Costela Assada</h4>
+                        </div>
+                        <p class="item-descricao">Costela bovina assada lentamente, acompanha farofa e vinagrete</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sucos e Cremes -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-blender"></i> Sucos e Cremes</h3>
+                <div class="cardapio-grid cardapio-grid-compact">
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-leaf"></i></div>
+                        <h4>Maracujá</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-apple-alt"></i></div>
+                        <h4>Graviola</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-glass-whiskey"></i></div>
+                        <h4>Suco 500ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-ice-cream"></i></div>
+                        <h4>Creme</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-seedling"></i></div>
+                        <h4>Açaí</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-lemon"></i></div>
+                        <h4>Cupuaçu</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-apple-alt"></i></div>
+                        <h4>Goiaba</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-glass-martini"></i></div>
+                        <h4>Açaí com Gás 500ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-lemon"></i></div>
+                        <h4>Limão</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-apple-alt"></i></div>
+                        <h4>Abacaxi</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Refrigerações -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-beer"></i> Refrigerações</h3>
+                <div class="cardapio-grid cardapio-grid-compact">
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-wine-bottle"></i></div>
+                        <h4>Coca-Cola</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-wine-bottle"></i></div>
+                        <h4>Guaraná Lata</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-wine-bottle"></i></div>
+                        <h4>Coca-Cola Guaraní Litro</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Brahma 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Amstel 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Heineken 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Budweiser 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Spaten 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-beer"></i></div>
+                        <h4>Cerveja Stella 600ml</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-tint"></i></div>
+                        <h4>Água sem Gás 500ml</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizzas por Tamanho -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-pizza-slice"></i> Pizzas - Diversos Tamanhos</h3>
+                <p class="categoria-subtitulo">Disponíveis em: Média (M), Grande (G) e Família (F)</p>
+                <div class="cardapio-grid cardapio-grid-compact">
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Calabresa Mussarela</h4>
+                        <p class="item-descricao-mini">Calabresa, mussarela</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Calabresa Mussarela Cebola</h4>
+                        <p class="item-descricao-mini">Calabresa, mussarela, cebola</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Banana</h4>
+                        <p class="item-descricao-mini">Mussarela, banana, canela, açúcar</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Alho</h4>
+                        <p class="item-descricao-mini">Mussarela, alho, cheiro verde, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Atum</h4>
+                        <p class="item-descricao-mini">Mussarela, atum, cebola, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Portuguesa</h4>
+                        <p class="item-descricao-mini">Mussarela, presunto, ovos, cebola, pimentão, tomate, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Frango com Catupiry</h4>
+                        <p class="item-descricao-mini">Mussarela, frango desfiado, catupiry, milho, azeitonas</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Mussarela</h4>
+                        <p class="item-descricao-mini">Mussarela, tomate, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Moda da Casa</h4>
+                        <p class="item-descricao-mini">Mussarela, presunto, bacon, milho, azeitonas, cebola, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Anchovas e Cebola</h4>
+                        <p class="item-descricao-mini">Mussarela, anchovas, cebola, tomate, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Palmito</h4>
+                        <p class="item-descricao-mini">Mussarela, palmito, tomate, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Vegetariana</h4>
+                        <p class="item-descricao-mini">Mussarela, tomate, cebola, pimentão, milho, azeitonas, palmito, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Margherita</h4>
+                        <p class="item-descricao-mini">Mussarela, tomate fresco, manjericão, azeite de oliva, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Milho</h4>
+                        <p class="item-descricao-mini">Mussarela, milho verde, azeitonas, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Mexicana</h4>
+                        <p class="item-descricao-mini">Mussarela, carne moída temperada, pimentão, cebola, milho, pimenta, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Carne de Sol</h4>
+                        <p class="item-descricao-mini">Mussarela, carne de sol desfiada, cebola roxa, tomate, orégano</p>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-pizza-slice"></i></div>
+                        <h4>Franguinho Bacon</h4>
+                        <p class="item-descricao-mini">Mussarela, frango desfiado, bacon crocante, catupiry, milho, azeitonas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sobremesas e Doces -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-cookie-bite"></i> Sobremesas</h3>
+                <div class="cardapio-grid cardapio-grid-compact">
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-candy-cane"></i></div>
+                        <h4>Chocolates</h4>
+                    </div>
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-cookie"></i></div>
+                        <h4>Bananada</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Acompanhamentos -->
+            <div class="cardapio-categoria">
+                <h3 class="categoria-titulo"><i class="fas fa-utensils"></i> Acompanhamentos</h3>
+                <div class="cardapio-grid cardapio-grid-compact">
+                    <div class="cardapio-item cardapio-item-simples">
+                        <div class="item-icon"><i class="fas fa-circle"></i></div>
+                        <h4>Azeitonas</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Localização -->
+    <section id="localizacao" class="localizacao">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Onde Estamos</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Visite-nos e prove a melhor pizza da região</p>
+            </div>
+            
+            <div class="localizacao-content">
+                <div class="localizacao-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Alameda Ribeirão Preto, 228 - Bela Vista, São Paulo - SP, 01331-001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Quinta: 18h - 23h<br>
+                            Sexta e Sábado: 18h - 00h<br>
+                            Domingo: 18h - 23h</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>01132530101<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mapa-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1169909524688!2d-46.65325539313803!3d-23.56424137322086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5983e62dccad%3A0x11407fdf449748b9!2sS%C3%A3o%20Paulo%20Pizzas%20-%20Bela%20Vista!5e0!3m2!1spt-BR!2sbr!4v1764726101176!5m2!1spt-BR!2sbr"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Localização Pizzaria da Cici">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Faça seu pedido ou tire suas dúvidas</p>
+            </div>
+            
+            <div class="contato-content">
+                <div class="contato-info">
+                    <h3>Fale Conosco</h3>
+                    <p>Entre em contato através dos nossos canais de atendimento. Estamos prontos para atendê-lo!</p>
+                    
+                    <div class="contato-metodos">
+                        <a href="https://wa.me/1132530101" class="contato-btn whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        
+                        <a href="tel:+551134567890" class="contato-btn telefone">
+                            <i class="fas fa-phone"></i>
+                            <span>(11) 3456-7890</span>
+                        </a>
+                        
+                        <a href="mailto:contato@pizzariadacici.com.br" class="contato-btn email">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                    
+                    <div class="redes-sociais">
+                        <h4>Siga-nos nas Redes Sociais</h4>
+                        <div class="social-links">
+                            <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Pizzaria da Cici</h4>
+                    <p>Servindo as melhores pizzas e comidas caseiras com amor e dedicação desde 2010.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horário</h4>
+                    <p>Seg - Qui: 18h - 23h<br>
+                    Sex - Sáb: 18h - 00h<br>
+                    Domingo: 18h - 23h</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-phone"></i>77988062051<br>
+                    <i class="fas fa-envelope"></i> contato@pizzariadacici.com.br<br>
+                    <i class="fas fa-map-marker-alt"></i> Alameda Ribeirão Preto, 228 - Bela Vista, São Paulo - SP, 01331-001</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pizzaria da Cici. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/77988062051" class="btn-whatsapp" id="btnWhatsApp" target="_blank" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript com defer para não bloquear renderização -->
+    <script src="main.js" defer></script>
+</body>
+</html>
